@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - run: docker build -t hearatlas-api:test backend
       - name: Start container
         run: docker run -d --name api -p 127.0.0.1:8000:8000 hearatlas-api:test
